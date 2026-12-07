@@ -20,6 +20,8 @@ cd android
 ./gradlew --stop
 ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a --no-daemon --console=plain "-Dorg.gradle.jvmargs=-Xmx3g -XX:MaxMetaspaceSize=768m" "-Dkotlin.daemon.jvm.options=-Xmx1g"
 
+//to add new feature to merge
+npx expo prebuild --platform android
 
 After changes then rebuild the APK
 Save your CSS changes, close VS Code and Chrome, open a standalone PowerShell, and run:
