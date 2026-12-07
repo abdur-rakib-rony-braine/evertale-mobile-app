@@ -16,6 +16,7 @@ import toastConfig from "@/components/comps/toast-config";
 import { useAuthStore } from "@/store/auth-store";
 import { useCartStore } from "@/store/cart-store";
 import { useWishlistStore } from "@/store/wishlist-store";
+import { usePushNotifications } from "@/hooks/usePushNotifications";
 
 SplashScreen.preventAutoHideAsync();
 
@@ -30,6 +31,9 @@ export default function RootLayout() {
   const loadSession = useAuthStore((s) => s.loadSession);
   const isInitialized = useAuthStore((s) => s.isInitialized);
   const userId = useAuthStore((s) => s.user?._id ?? null);
+  const authToken = useAuthStore((s) => s.token ?? null);
+
+  usePushNotifications({ authToken });
 
   useEffect(() => {
     if (fontsLoaded) {

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "998909552714",
+    "project_id": "evertale-b9b41",
+    "storage_bucket": "evertale-b9b41.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:998909552714:android:544bd2bf72991f8a89deb3",
+        "android_client_info": {
+          "package_name": "au.com.evertale.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCI7Bh4ubu_gmod1siTR-ZFFZeGe_YRm30"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
