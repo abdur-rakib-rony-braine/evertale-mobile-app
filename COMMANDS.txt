@@ -24,7 +24,7 @@ cd android
 After changes then rebuild the APK
 Save your CSS changes, close VS Code and Chrome, open a standalone PowerShell, and run:
 
-$env:JAVA_HOME="C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot"
+$env:JAVA_HOME=(Get-ChildItem "C:\Program Files\Eclipse Adoptium" -Directory | Where-Object Name -like "jdk-17*" | Sort-Object Name -Descending | Select-Object -First 1).FullName
 $env:Path="$env:JAVA_HOME\bin;$env:Path"
 $env:ANDROID_HOME="D:\Android\Sdk"
 $env:ANDROID_SDK_ROOT="D:\Android\Sdk"
