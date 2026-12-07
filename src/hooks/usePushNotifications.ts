@@ -27,6 +27,7 @@ export function usePushNotifications({ authToken }: Options = {}) {
 
     const setup = async () => {
       const token = await getFcmToken();
+      console.log('FCM_TOKEN', token);
       if (token && mounted) {
         await registerDeviceToken(token, authToken).catch(() => {});
       }
